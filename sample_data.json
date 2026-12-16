@@ -1,0 +1,17 @@
+[
+    {
+        "subject": "Mathematics",
+        "date": "2026-12-16",
+        "duration_minutes": 75
+    },
+    {
+        "subject": "Python",
+        "date": "2026-12-16",
+        "duration_minutes": 50
+    },
+    {
+        "subject": "Mathematics",
+        "date": "2026-12-17",
+        "duration_minutes": 40
+    }
+]
